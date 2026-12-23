@@ -15,7 +15,7 @@
     "geom:longitude": -122.38346599781815,
     "mz:is_current": 1,
     "sfo:level": 2,
-    "sfomuseum:date_end": "2027-03-14",
+    "sfomuseum:date_end": "2027-06-06",
     "sfomuseum:date_start": "2026-08-01",
     "sfomuseum:description": "",
     "sfomuseum:exhibition_id": 2209,
@@ -76,7 +76,7 @@
       }
     ],
     "wof:id": 2048166445,
-    "wof:lastmodified": 1797928016,
+    "wof:lastmodified": 1798014459,
     "wof:name": "Jim Marshall: Two Sides of the Same Coin",
     "wof:parent_id": 1947304635,
     "wof:placetype": "installation",

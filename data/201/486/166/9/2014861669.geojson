@@ -15,7 +15,7 @@
     "geom:longitude": -122.38897295514269,
     "mz:is_current": 1,
     "sfo:level": 3,
-    "sfomuseum:date_end": "2028-01-09",
+    "sfomuseum:date_end": "2028-03-05",
     "sfomuseum:date_start": "2026-02-21",
     "sfomuseum:description": "",
     "sfomuseum:exhibition_id": 2155,
@@ -78,7 +78,7 @@
       }
     ],
     "wof:id": 2014861669,
-    "wof:lastmodified": 1797928016,
+    "wof:lastmodified": 1798014459,
     "wof:name": "Indoor Eden: Victorian Jardinières",
     "wof:parent_id": 1947304221,
     "wof:placetype": "installation",
