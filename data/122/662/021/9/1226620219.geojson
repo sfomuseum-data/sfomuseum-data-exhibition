@@ -53,7 +53,8 @@
       1159157077,
       85922583,
       85688637,
-      1159157317
+      1159157317,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -71,13 +72,14 @@
         "installation_id": 1226620219,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157317
       }
     ],
     "wof:id": 1226620219,
     "wof:label": "Photo Alliance | Home (2018-05-08 - 2018-08-14)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Photo Alliance: Home",
     "wof:parent_id": 1159157077,
     "wof:placetype": "installation",
@@ -93,5 +95,5 @@
     -122.38560464919266,
     37.612579503649634
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38560464919266,37.612579503649634]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.385605,37.61258]]}
 }

@@ -48,7 +48,8 @@
       1360516123,
       85922583,
       85688637,
-      1159396167
+      1159396167,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226618905,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396167
       }
     ],
     "wof:id": 1226618905,
     "wof:label": "History of Audio: The Engineering of Sound (2006-09-21 - 2007-07-09)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "History of Audio: The Engineering of Sound",
     "wof:parent_id": 1360516123,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38719725366178,
     37.61908725586695
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38719725366178,37.61908725586695]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387197,37.619087]]}
 }

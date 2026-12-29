@@ -50,7 +50,8 @@
       1360516119,
       85922583,
       85688637,
-      1159396157
+      1159396157,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -68,13 +69,14 @@
         "installation_id": 1226619919,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396157
       }
     ],
     "wof:id": 1226619919,
     "wof:label": "From Kezar to Candlestick: The Photography of Frank Rippon (2015-09-18 - 2016-03-06)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "From Kezar to Candlestick: The Photography of Frank Rippon",
     "wof:parent_id": 1360516119,
     "wof:placetype": "installation",
@@ -90,5 +92,5 @@
     -122.38719725366178,
     37.61908725586695
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38719725366178,37.61908725586695]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387197,37.619087]]}
 }

@@ -42,7 +42,8 @@
       1159157271,
       1159396267,
       1175727175,
-      1159157307
+      1159157307,
+      554784711
     ],
     "wof:country": "US",
     "wof:created": 1614384170,
@@ -59,13 +60,14 @@
         "installation_id": 1863490099,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1863490099,
     "wof:label": "Kids’ Spot: Spirogyrate (2017~)",
-    "wof:lastmodified": 1798532489,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Kids’ Spot: Spirogyrate",
     "wof:parent_id": 1175727175,
     "wof:placetype": "installation",
@@ -86,5 +88,5 @@
     -122.38445430994034,
     37.61866960803538
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38445430994034,37.61866960803538]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384454,37.61867]]}
 }

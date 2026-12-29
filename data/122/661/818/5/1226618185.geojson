@@ -46,7 +46,8 @@
       1360516267,
       85922583,
       85688637,
-      1159554827
+      1159554827,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226618185,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554827
       }
     ],
     "wof:id": 1226618185,
     "wof:label": "Japanese Art Swords (1985-11-19 - 1986-01-01)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Japanese Art Swords",
     "wof:parent_id": 1360516267,
     "wof:placetype": "installation",
@@ -85,5 +87,5 @@
     -122.38481416647545,
     37.61778741781103
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38481416647545,37.61778741781103]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

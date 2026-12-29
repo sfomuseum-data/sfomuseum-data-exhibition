@@ -42,7 +42,8 @@
       1360516253,
       85922583,
       85688637,
-      1159396109
+      1159396109,
+      554784711
     ],
     "wof:country": "US",
     "wof:created": 1614384183,
@@ -59,12 +60,13 @@
         "installation_id": 1729842191,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396109
       }
     ],
     "wof:id": 1729842191,
-    "wof:lastmodified": 1798532489,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Kids’ Spot: Bay Area Bird Encounters",
     "wof:parent_id": 1360516253,
     "wof:placetype": "installation",
@@ -81,5 +83,5 @@
     -122.3812258897383,
     37.61753800404816
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.3812258897383,37.61753800404816]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.381226,37.617538]]}
 }

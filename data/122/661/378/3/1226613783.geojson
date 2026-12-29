@@ -46,7 +46,8 @@
       1360516497,
       85922583,
       85688637,
-      1159554829
+      1159554829,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226613783,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1226613783,
     "wof:label": "Gone Fishing (1989-07-15 - 1989-09-10)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Gone Fishing",
     "wof:parent_id": 1360516497,
     "wof:placetype": "installation",

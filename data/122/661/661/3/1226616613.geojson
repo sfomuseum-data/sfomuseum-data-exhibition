@@ -48,7 +48,8 @@
       1360516227,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226616613,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226616613,
     "wof:label": "Bay Area Waters (1992-09-16 - 1992-12-31)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Bay Area Waters",
     "wof:parent_id": 1360516227,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38560462151302,
     37.612579621116986
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38560462151302,37.612579621116986]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.385605,37.61258]]}
 }

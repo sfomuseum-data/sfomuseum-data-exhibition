@@ -45,7 +45,8 @@
       1360521557,
       85922583,
       85688637,
-      1360521543
+      1360521543,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -62,13 +63,14 @@
         "installation_id": 1226604945,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1360521543
       }
     ],
     "wof:id": 1226604945,
     "wof:label": "African Shields (2000-09-08 - 2001-04-16)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "African Shields",
     "wof:parent_id": 1360521557,
     "wof:placetype": "installation",

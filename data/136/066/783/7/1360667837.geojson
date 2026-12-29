@@ -48,7 +48,8 @@
       1159157037,
       85922583,
       85688637,
-      1159157333
+      1159157333,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,12 +67,13 @@
         "installation_id": 1360667837,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1360667837,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "A Sterling Renaissance: British Silver Design 1957-2018",
     "wof:parent_id": 1159157037,
     "wof:placetype": "installation",
@@ -87,5 +89,5 @@
     -122.38972520542025,
     37.61659358252093
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38972520542025,37.61659358252093]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.389725,37.616594]]}
 }

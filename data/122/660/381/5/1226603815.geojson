@@ -46,7 +46,8 @@
       1360516279,
       85922583,
       85688637,
-      1159396107
+      1159396107,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226603815,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396107
       }
     ],
     "wof:id": 1226603815,
     "wof:label": "The Art and Utility of California Indian Basketry (2000-11-27 - 2001-06-25)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "The Art and Utility of California Indian Basketry",
     "wof:parent_id": 1360516279,
     "wof:placetype": "installation",
@@ -85,5 +87,5 @@
     -122.38901990349568,
     37.61453299582842
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38901990349568,37.61453299582842]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.38902,37.614533]]}
 }

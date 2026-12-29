@@ -49,7 +49,8 @@
       102087579,
       85688637,
       1159554803,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -67,13 +68,14 @@
         "installation_id": 1226604027,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226604027,
     "wof:label": "Shaken Not Stirred: Cocktail Shakers and Design (1998-03-10 - 1999-01-04)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Shaken Not Stirred: Cocktail Shakers and Design",
     "wof:parent_id": 1360516127,
     "wof:placetype": "installation",
@@ -89,5 +91,5 @@
     -122.38719725366178,
     37.61908725586695
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38719725366178,37.61908725586695]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387197,37.619087]]}
 }

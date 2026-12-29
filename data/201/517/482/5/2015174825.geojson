@@ -39,7 +39,8 @@
       1360521555,
       85922583,
       85688637,
-      1360521545
+      1360521545,
+      554784711
     ],
     "wof:country": "US",
     "wof:created": 1775077980,
@@ -55,12 +56,13 @@
         "installation_id": 2015174825,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1360521545
       }
     ],
     "wof:id": 2015174825,
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Leo Holub: Artists in their Studios",
     "wof:parent_id": 1360521555,
     "wof:placetype": "installation",
@@ -75,5 +77,5 @@
     -122.38481416647545,
     37.61778741781103
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38481416647545,37.61778741781103]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

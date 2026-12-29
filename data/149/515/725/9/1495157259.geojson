@@ -47,7 +47,8 @@
       85688637,
       1159157271,
       1159157333,
-      1360541695
+      1360541695,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -55,6 +56,7 @@
     "wof:geomhash": "17686d3c10868a6c85a7078f4fd30af3",
     "wof:hierarchy": [
       {
+        "arcade_id": 1159157863,
         "building_id": 1159157271,
         "campus_id": 102527513,
         "concourse_id": 1159157335,
@@ -65,13 +67,14 @@
         "installation_id": 1495157259,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157863,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1495157259,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Singapore Airlines 40th Anniversary Dinner",
     "wof:parent_id": 1360541695,
     "wof:placetype": "installation",
@@ -87,5 +90,5 @@
     -122.3879113760689,
     37.614502386613836
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.3879113760689,37.614502386613836]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387911,37.614502]]}
 }

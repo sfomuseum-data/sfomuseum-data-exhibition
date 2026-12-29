@@ -59,6 +59,7 @@
     "wof:geomhash": "550937090359382ce4cb3d6110c4f7fe",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -88,7 +89,7 @@
       }
     ],
     "wof:id": 1495157237,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Above the Bay: The Aerial Photography of Stanley Page",
     "wof:parent_id": 1477855943,
     "wof:placetype": "installation",
@@ -106,5 +107,5 @@
     -122.38801717827252,
     37.61427924119855
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38801717827252,37.61427924119855]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388017,37.614279]]}
 }

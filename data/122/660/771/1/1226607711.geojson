@@ -46,7 +46,8 @@
       1360516471,
       85922583,
       85688637,
-      1159554829
+      1159554829,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226607711,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1226607711,
     "wof:label": "Folk Art Animals (1990-12-01 - 1991-02-15)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Folk Art Animals",
     "wof:parent_id": 1360516471,
     "wof:placetype": "installation",

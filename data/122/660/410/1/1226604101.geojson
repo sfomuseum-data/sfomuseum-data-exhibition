@@ -46,7 +46,8 @@
       1159157869,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226604101,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226604101,
     "wof:label": "Office Design: Then and Now (1997-08-01 - 1998-04-17)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Office Design: Then and Now",
     "wof:parent_id": 1159157869,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       85688637,
       1159554801,
       1159157921,
-      1159554819
+      1159554819,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226613369,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554819
       }
     ],
     "wof:id": 1226613369,
     "wof:label": "Children's Art: French-American International School (1988-07-01 - 1988-12-31)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "French American International School",
     "wof:parent_id": 1159157921,
     "wof:placetype": "installation",

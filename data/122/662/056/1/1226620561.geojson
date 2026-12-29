@@ -53,7 +53,8 @@
       1159157041,
       85922583,
       85688637,
-      1159157333
+      1159157333,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -71,13 +72,14 @@
         "installation_id": 1226620561,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1226620561,
     "wof:label": "A Legacy of Pride: Gilbert Baker and the 40th Anniversary of the Rainbow Flag (2018-04-06 - 2019-01-14)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "A Legacy of Pride: Gilbert Baker and the 40th Anniversary of the Rainbow Flag",
     "wof:parent_id": 1159157041,
     "wof:placetype": "installation",
@@ -93,5 +95,5 @@
     -122.38926704301338,
     37.61564469738159
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38926704301338,37.61564469738159]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.389267,37.615645]]}
 }

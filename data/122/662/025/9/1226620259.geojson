@@ -48,7 +48,8 @@
       1159157075,
       85922583,
       85688637,
-      1159157317
+      1159157317,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -65,14 +66,15 @@
         "installation_id": 1226620259,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157317
       }
     ],
     "wof:id": 1226620259,
     "wof:label": "Kids and Art (2018-01-23 - 2018-04-24)",
-    "wof:lastmodified": 1798532486,
-    "wof:name": "Kids \u0026 Art Foundation",
+    "wof:lastmodified": 1798580985,
+    "wof:name": "Kids & Art Foundation",
     "wof:parent_id": 1159157075,
     "wof:placetype": "installation",
     "wof:placetype_alt": "exhibition",
@@ -87,5 +89,5 @@
     -122.38444211236417,
     37.614828422481345
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38444211236417,37.614828422481345]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384442,37.614828]]}
 }

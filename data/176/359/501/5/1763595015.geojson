@@ -51,6 +51,7 @@
     "wof:geomhash": "78c279e5948682f9cdd00a0e489ee727",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -80,7 +81,7 @@
       }
     ],
     "wof:id": 1763595015,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Special Collections Poster: Qantas Airways",
     "wof:parent_id": 1729813685,
     "wof:placetype": "installation",
@@ -95,5 +96,5 @@
     -122.38779703838323,
     37.61435718833335
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38779703838323,37.61435718833335],[-122.38779703838323,37.61435718833335]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387797,37.614357],[-122.387797,37.614357]]}
 }

@@ -48,7 +48,8 @@
       1360516143,
       85922583,
       85688637,
-      1159396123
+      1159396123,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226616773,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396123
       }
     ],
     "wof:id": 1226616773,
     "wof:label": "Drawing on Rock: Prehistoric Rock Art from the Appalachian Highlands (2004-11-01 - 2005-03-07)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Drawing on Rock: Prehistoric Rock Art from the Appalachian Highlands",
     "wof:parent_id": 1360516143,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38730757726586,
     37.62040377299203
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38730757726586,37.62040377299203]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

@@ -58,6 +58,7 @@
     "wof:geomhash": "3f06625087c54d8890d1242e8f3e173f",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -87,7 +88,7 @@
       }
     ],
     "wof:id": 1495157219,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Widebody: The Launch of the Jumbojets in the Early 1970s",
     "wof:parent_id": 1477855949,
     "wof:placetype": "installation",
@@ -103,5 +104,5 @@
     -122.38771606556722,
     37.61438704894156
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38771606556722,37.61438704894156],[-122.38771606556722,37.61438704894156]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387716,37.614387],[-122.387716,37.614387]]}
 }

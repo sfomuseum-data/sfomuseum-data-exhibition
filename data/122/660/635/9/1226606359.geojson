@@ -46,7 +46,8 @@
       1159157883,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226606359,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226606359,
     "wof:label": "Red, White, and Blue: American Poltical Campaigns (1996-04-01 - 1996-11-06)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Red, White, and Blue: American Poltical Campaigns",
     "wof:parent_id": 1159157883,
     "wof:placetype": "installation",

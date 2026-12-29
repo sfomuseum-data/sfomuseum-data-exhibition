@@ -52,7 +52,8 @@
       85688637,
       1159157271,
       1159157333,
-      1360541667
+      1360541667,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -60,6 +61,7 @@
     "wof:geomhash": "e29cf68e891156b51b715c504db9a5f4",
     "wof:hierarchy": [
       {
+        "arcade_id": 1159157863,
         "building_id": 1159157271,
         "campus_id": 102527513,
         "concourse_id": 1159157335,
@@ -70,6 +72,7 @@
         "installation_id": 1729859055,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1159157863,
         "wing_id": 1159157333
@@ -77,7 +80,7 @@
     ],
     "wof:id": 1729859055,
     "wof:label": "Aluminum: The Miracle Metal of Aviation (2017~)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Aluminum: The Miracle Metal of Aviation",
     "wof:parent_id": 1360541667,
     "wof:placetype": "installation",

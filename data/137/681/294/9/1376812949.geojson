@@ -44,7 +44,8 @@
       85688637,
       1159554801,
       1159157867,
-      1159554827
+      1159554827,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -61,12 +62,13 @@
         "installation_id": 1376812949,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554827
       }
     ],
     "wof:id": 1376812949,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Artists Quilts",
     "wof:parent_id": 1159157867,
     "wof:placetype": "installation",

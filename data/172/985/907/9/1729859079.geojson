@@ -51,7 +51,8 @@
       1159396337,
       1159396221,
       1360392587,
-      1159396167
+      1159396167,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -69,13 +70,14 @@
         "installation_id": 1729859079,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396167
       }
     ],
     "wof:id": 1729859079,
     "wof:label": "Kids' Spot II (2011~)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Kids' Spot II: Exploratorium",
     "wof:parent_id": 1360392587,
     "wof:placetype": "installation",
@@ -95,5 +97,5 @@
     -122.39008706282495,
     37.62086428382005
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.39008706282495,37.62086428382005]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.390087,37.620864]]}
 }

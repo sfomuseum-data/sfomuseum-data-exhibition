@@ -45,7 +45,8 @@
       1360521559,
       85922583,
       85688637,
-      1360521545
+      1360521545,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -62,13 +63,14 @@
         "installation_id": 1226619697,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1360521545
       }
     ],
     "wof:id": 1226619697,
     "wof:label": "San Francisco Ethnic Dance (2008-06-03 - 2008-09-05)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "R.J. Muna: 30th Anniversary San Francisco Ethnic Dance Festival",
     "wof:parent_id": 1360521559,
     "wof:placetype": "installation",

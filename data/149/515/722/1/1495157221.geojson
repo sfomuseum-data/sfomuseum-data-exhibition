@@ -58,6 +58,7 @@
     "wof:geomhash": "702997f28fd66c0dac64297c29309ae7",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -87,7 +88,7 @@
       }
     ],
     "wof:id": 1495157221,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Flying the Freedom Birds: Airlines and the Vietnam War",
     "wof:parent_id": 1477855947,
     "wof:placetype": "installation",
@@ -103,5 +104,5 @@
     -122.38769587933402,
     37.61435019844274
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38769587933402,37.61435019844274],[-122.38769587933402,37.61435019844274]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387696,37.61435],[-122.387696,37.61435]]}
 }

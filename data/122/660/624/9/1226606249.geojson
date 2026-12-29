@@ -46,7 +46,8 @@
       1159157883,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226606249,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226606249,
     "wof:label": "Deer from around the World (1994-11-15 - 1995-01-02)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Deer from around the World",
     "wof:parent_id": 1159157883,
     "wof:placetype": "installation",

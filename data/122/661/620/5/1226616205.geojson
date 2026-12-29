@@ -46,7 +46,8 @@
       1159157883,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226616205,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226616205,
     "wof:label": "Bay Area Glass Artists (1991-03-01 - 1991-04-30)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Bay Area Glass Artists",
     "wof:parent_id": 1159157883,
     "wof:placetype": "installation",

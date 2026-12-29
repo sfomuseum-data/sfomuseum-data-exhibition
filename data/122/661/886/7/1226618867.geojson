@@ -46,7 +46,8 @@
       1360516189,
       85922583,
       85688637,
-      1159396107
+      1159396107,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226618867,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396107
       }
     ],
     "wof:id": 1226618867,
     "wof:label": "Arrangement in Red, White, and Blue (2002-11-25 - 2003-08-05)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Arrangement in Red, White, and Blue",
     "wof:parent_id": 1360516189,
     "wof:placetype": "installation",
@@ -85,5 +87,5 @@
     -122.38894152323134,
     37.61542448763906
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38894152323134,37.61542448763906]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388942,37.615424]]}
 }

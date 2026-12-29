@@ -48,7 +48,8 @@
       1360516225,
       85922583,
       85688637,
-      1159396115
+      1159396115,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226617655,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396115
       }
     ],
     "wof:id": 1226617655,
     "wof:label": "Sheree Kaslikowski: Sky/Flights (2004-06-01 - 2004-09-29)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Sheree Kaslikowski: Sky/Flights",
     "wof:parent_id": 1360516225,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38560462151302,
     37.612579621116986
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38560462151302,37.612579621116986]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.385605,37.61258]]}
 }

@@ -76,13 +76,14 @@
       }
     ],
     "wof:id": 1746382299,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Harvey Milk Temporary Concession Walls",
     "wof:parent_id": 1745887101,
     "wof:placetype": "installation",
     "wof:placetype_alt": "exhibition",
     "wof:repo": "sfomuseum-data-exhibition",
     "wof:superseded_by": [
+      1863466805,
       1863468913
     ],
     "wof:supersedes": []
@@ -93,5 +94,5 @@
     -122.38502042073,
     37.6133449408613
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38502042073,37.6133449408613],[-122.38502042073,37.6133449408613]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.38502,37.613345],[-122.38502,37.613345]]}
 }

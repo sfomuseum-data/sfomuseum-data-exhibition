@@ -46,7 +46,8 @@
       1360516267,
       85922583,
       85688637,
-      1159554827
+      1159554827,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226612543,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554827
       }
     ],
     "wof:id": 1226612543,
     "wof:label": "Philippine Textiles (1987-05-15 - 1987-06-08)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Philippine Textiles",
     "wof:parent_id": 1360516267,
     "wof:placetype": "installation",
@@ -85,5 +87,5 @@
     -122.38481416647545,
     37.61778741781103
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38481416647545,37.61778741781103]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

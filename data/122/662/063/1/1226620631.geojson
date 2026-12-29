@@ -48,7 +48,8 @@
       1159157937,
       85922583,
       85688637,
-      1159157307
+      1159157307,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -65,13 +66,14 @@
         "installation_id": 1226620631,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1226620631,
     "wof:label": "Student Art: Gunn High School (2018-04-26 - 2018-07-26)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Henry M. Gunn High School: Impermanence: A Point of Existence",
     "wof:parent_id": 1159157937,
     "wof:placetype": "installation",
@@ -87,5 +89,5 @@
     -122.38853215754116,
     37.61690119253437
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38853215754116,37.61690119253437]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388532,37.616901]]}
 }

@@ -53,6 +53,7 @@
     "wof:geomhash": "f10cd94d261efad95e72d43d40cceff7",
     "wof:hierarchy": [
       {
+        "arcade_id": 1729813675,
         "building_id": 1729792387,
         "campus_id": 102527513,
         "concourse_id": 1729792679,
@@ -82,7 +83,7 @@
       }
     ],
     "wof:id": 1746382267,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Australian Airliners Across the Pacific",
     "wof:parent_id": 1729813735,
     "wof:placetype": "installation",
@@ -97,5 +98,5 @@
     -122.38819101441787,
     37.61441704389456
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38819101441787,37.61441704389456],[-122.38819101441787,37.61441704389456]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388191,37.614417],[-122.388191,37.614417]]}
 }

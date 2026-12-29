@@ -47,7 +47,8 @@
       1159157271,
       1159157335,
       1159157039,
-      1159157333
+      1159157333,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -65,12 +66,13 @@
         "installation_id": 1495157235,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157333
       }
     ],
     "wof:id": 1495157235,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "The Intriguing World of Insects",
     "wof:parent_id": 1159157039,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38901990349568,
     37.61453299582842
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38901990349568,37.61453299582842]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.38902,37.614533]]}
 }

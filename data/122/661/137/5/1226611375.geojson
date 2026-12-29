@@ -48,7 +48,8 @@
       1360516145,
       85922583,
       85688637,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226611375,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226611375,
     "wof:label": "California from the Air (1992-11-01 - 1993-01-31)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "California from the Air",
     "wof:parent_id": 1360516145,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38730757726586,
     37.62040377299203
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38730757726586,37.62040377299203]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

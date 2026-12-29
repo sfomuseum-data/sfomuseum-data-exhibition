@@ -48,7 +48,8 @@
       1360516147,
       85922583,
       85688637,
-      1159554819
+      1159554819,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226612641,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554819
       }
     ],
     "wof:id": 1226612641,
     "wof:label": "Photographs of Italy (1987-09-24 - 1987-11-04)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Photographs of Italy",
     "wof:parent_id": 1360516147,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38730757726586,
     37.62040377299203
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38730757726586,37.62040377299203]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

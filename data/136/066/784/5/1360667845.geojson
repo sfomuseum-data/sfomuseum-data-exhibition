@@ -51,7 +51,8 @@
       1159157073,
       85922583,
       85688637,
-      1159157317
+      1159157317,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -68,13 +69,14 @@
         "installation_id": 1360667845,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157317
       }
     ],
     "wof:id": 1360667845,
-    "wof:lastmodified": 1798532486,
-    "wof:name": "Kirk Crippens \u0026 Gretchen LeMaistre: Live Burls",
+    "wof:lastmodified": 1798580985,
+    "wof:name": "Kirk Crippens & Gretchen LeMaistre: Live Burls",
     "wof:parent_id": 1159157073,
     "wof:placetype": "installation",
     "wof:placetype_alt": "exhibition",
@@ -89,5 +91,5 @@
     -122.38411942369108,
     37.6154571162206
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38411942369108,37.6154571162206]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384119,37.615457]]}
 }

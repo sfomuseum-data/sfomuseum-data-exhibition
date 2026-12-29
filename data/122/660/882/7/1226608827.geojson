@@ -46,7 +46,8 @@
       1360516467,
       85922583,
       85688637,
-      1159554829
+      1159554829,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226608827,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1226608827,
     "wof:label": "Architectural Building Blocks (1994-10-30 - 1995-02-10)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Architectural Building Blocks",
     "wof:parent_id": 1360516467,
     "wof:placetype": "installation",

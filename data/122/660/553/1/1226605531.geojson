@@ -46,7 +46,8 @@
       1360516179,
       85922583,
       85688637,
-      1159396123
+      1159396123,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226605531,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396123
       }
     ],
     "wof:id": 1226605531,
     "wof:label": "World's Fairs (2002-04-07 - 2002-09-17)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "World's Fairs",
     "wof:parent_id": 1360516179,
     "wof:placetype": "installation",
@@ -85,5 +87,5 @@
     -122.38853215754116,
     37.61690119253437
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38853215754116,37.61690119253437]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388532,37.616901]]}
 }

@@ -48,7 +48,8 @@
       1360516133,
       85922583,
       85688637,
-      1159396129
+      1159396129,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226617397,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396129
       }
     ],
     "wof:id": 1226617397,
     "wof:label": "Carousel Animals from Golden Gate Park Carousel (1982-02-14 - 1982-05-15)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Carousel Animals from Golden Gate Park Carousel",
     "wof:parent_id": 1360516133,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38719725366178,
     37.61908725586695
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38719725366178,37.61908725586695]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387197,37.619087]]}
 }

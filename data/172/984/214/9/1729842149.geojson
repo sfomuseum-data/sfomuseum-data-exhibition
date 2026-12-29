@@ -53,6 +53,7 @@
     "wof:geomhash": "ea700b70fc3d45c089e8f79bca50c02f",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -82,7 +83,7 @@
       }
     ],
     "wof:id": 1729842149,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "On Silent Wings: Published Works on Gliding and Soaring Flight",
     "wof:parent_id": 1477855955,
     "wof:placetype": "installation",
@@ -101,5 +102,5 @@
     -122.38796986286737,
     37.614313674666654
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38796986286737,37.614313674666654]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.38797,37.614314]]}
 }

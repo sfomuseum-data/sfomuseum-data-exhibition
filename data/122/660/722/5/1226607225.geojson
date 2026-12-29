@@ -48,7 +48,8 @@
       1159157885,
       85922583,
       85688637,
-      1159554829
+      1159554829,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226607225,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554829
       }
     ],
     "wof:id": 1226607225,
     "wof:label": "International Character Toys from the Collection of Teruhisa Kitahara (1995-12-01 - 1996-04-01)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "International Character Toys from the Collection of Teruhisa Kitahara",
     "wof:parent_id": 1159157885,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       1159157065,
       85922583,
       85688637,
-      1159396121
+      1159396121,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,12 +64,13 @@
         "installation_id": 1360672475,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396121
       }
     ],
     "wof:id": 1360672475,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Doug Fogelson: Chemical Alterations",
     "wof:parent_id": 1159157065,
     "wof:placetype": "installation",
@@ -84,5 +86,5 @@
     -122.38481416647545,
     37.61778741781103
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38481416647545,37.61778741781103]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

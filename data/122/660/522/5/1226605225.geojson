@@ -48,7 +48,8 @@
       1360516125,
       85922583,
       85688637,
-      1159396123
+      1159396123,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -66,13 +67,14 @@
         "installation_id": 1226605225,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396123
       }
     ],
     "wof:id": 1226605225,
     "wof:label": "The Nut Tree Restaurant and Airfield Model Aircraft Collection I (2000-02-01 - 2002-02-01)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "The Nut Tree Restaurant and Airfield Model Aircraft Collection I",
     "wof:parent_id": 1360516125,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38719725366178,
     37.61908725586695
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38719725366178,37.61908725586695]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387197,37.619087]]}
 }

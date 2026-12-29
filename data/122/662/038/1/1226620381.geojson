@@ -50,7 +50,8 @@
       1159157057,
       85922583,
       85688637,
-      1159157307
+      1159157307,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -68,13 +69,14 @@
         "installation_id": 1226620381,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1226620381,
     "wof:label": "Corey Arnold: Aleutian Dreams (2018-05-10 - 2018-08-16)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Corey Arnold: Aleutian Dreams",
     "wof:parent_id": 1159157057,
     "wof:placetype": "installation",
@@ -90,5 +92,5 @@
     -122.38730757726586,
     37.62040377299203
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38730757726586,37.62040377299203]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

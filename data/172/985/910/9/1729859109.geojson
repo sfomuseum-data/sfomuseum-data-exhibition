@@ -45,7 +45,8 @@
       85688637,
       1159396333,
       1360516263,
-      1159396109
+      1159396109,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -62,13 +63,14 @@
         "installation_id": 1729859109,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396109
       }
     ],
     "wof:id": 1729859109,
     "wof:label": "Museum Posters (2011~)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Museum Posters",
     "wof:parent_id": 1360516263,
     "wof:placetype": "installation",
@@ -86,5 +88,5 @@
     -122.38481416647545,
     37.61778741781103
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38481416647545,37.61778741781103]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

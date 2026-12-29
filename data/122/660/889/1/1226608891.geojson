@@ -46,7 +46,8 @@
       1360516451,
       85922583,
       85688637,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226608891,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226608891,
     "wof:label": "Ancient Textiles: New Acquisitions from the Fine Arts Museums of San Francisco (1990-10-16 - 1991-01-31)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Ancient Textiles: New Acquisitions from the Fine Arts Museums of San Francisco",
     "wof:parent_id": 1360516451,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       1159157875,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226604431,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226604431,
     "wof:label": "Platform Shoes - History - 60’s Fashion - Today (1998-07-30 - 1999-04-01)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Platform Shoes - History - 60’s Fashion - Today",
     "wof:parent_id": 1159157875,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       1360516443,
       85922583,
       85688637,
-      1159396115
+      1159396115,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226604971,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396115
       }
     ],
     "wof:id": 1226604971,
     "wof:label": "Product Imaging: The Art of Advertising (2001-11-14 - 2002-03-30)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Product Imaging: The Art of Advertising",
     "wof:parent_id": 1360516443,
     "wof:placetype": "installation",

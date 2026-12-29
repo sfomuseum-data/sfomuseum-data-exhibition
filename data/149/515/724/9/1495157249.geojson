@@ -47,7 +47,8 @@
       1159157271,
       1159396301,
       1159157057,
-      1159157307
+      1159157307,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -65,12 +66,13 @@
         "installation_id": 1495157249,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159157307
       }
     ],
     "wof:id": 1495157249,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Keliy Anderson-Staley: [hyphen] Americans",
     "wof:parent_id": 1159157057,
     "wof:placetype": "installation",
@@ -88,5 +90,5 @@
     -122.38730757726586,
     37.62040377299203
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38730757726586,37.62040377299203]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

@@ -51,6 +51,7 @@
     "wof:geomhash": "17686d3c10868a6c85a7078f4fd30af3",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -80,7 +81,7 @@
       }
     ],
     "wof:id": 1746480481,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Aeronautical Society Gala 2019",
     "wof:parent_id": 1477855941,
     "wof:placetype": "installation",
@@ -95,5 +96,5 @@
     -122.3879113760689,
     37.614502386613836
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.3879113760689,37.614502386613836]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387911,37.614502]]}
 }
