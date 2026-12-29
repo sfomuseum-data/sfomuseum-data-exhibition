@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.387911,37.614502,-122.387911,37.614502",
-    "geom:latitude": 37.614502386613836,
-    "geom:longitude": -122.3879113760689,
+    "geom:latitude": 37.614502,
+    "geom:longitude": -122.387911,
     "millsfield:count_collection_objects": 21,
     "mz:is_current": 0,
     "sfo:level": 2,
@@ -48,7 +48,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1634245652,
-    "wof:geomhash": "17686d3c10868a6c85a7078f4fd30af3",
+    "wof:geomhash": "324c69442711edd456e23675ffe35970",
     "wof:hierarchy": [
       {
         "arcade_id": 1477855937,
@@ -81,7 +81,7 @@
       }
     ],
     "wof:id": 1746480481,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Aeronautical Society Gala 2019",
     "wof:parent_id": 1477855941,
     "wof:placetype": "installation",
@@ -91,10 +91,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3879113760689,
-    37.614502386613836,
-    -122.3879113760689,
-    37.614502386613836
+    -122.387911,
+    37.614502,
+    -122.387911,
+    37.614502
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.387911,37.614502]]}
 }

@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.388036,37.614455,-122.388036,37.614455",
-    "geom:latitude": 37.61445519279513,
-    "geom:longitude": -122.38803563510608,
+    "geom:latitude": 37.614455,
+    "geom:longitude": -122.388036,
     "mz:is_current": 0,
     "sfo:level": 3,
     "sfomuseum:date_end": "",
@@ -47,7 +47,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1651003437,
-    "wof:geomhash": "161480260a6dd8a07848c2338e7cf56d",
+    "wof:geomhash": "09c6f4deebbc0f340c3fd9d6e246e8d8",
     "wof:hierarchy": [
       {
         "arcade_id": 1729813675,
@@ -80,7 +80,7 @@
       }
     ],
     "wof:id": 1763595003,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "China Clipper (Propeller)",
     "wof:parent_id": 1729813737,
     "wof:placetype": "installation",
@@ -92,10 +92,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38803563510608,
-    37.61445519279513,
-    -122.38803563510608,
-    37.61445519279513
+    -122.388036,
+    37.614455,
+    -122.388036,
+    37.614455
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.388036,37.614455],[-122.388036,37.614455]]}
 }

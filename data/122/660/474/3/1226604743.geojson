@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 239.973087,
     "geom:bbox": "-122.390087,37.620864,-122.390087,37.620864",
-    "geom:latitude": 37.62086428382005,
-    "geom:longitude": -122.39008706282495,
+    "geom:latitude": 37.620864,
+    "geom:longitude": -122.390087,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -57,7 +57,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614214863,
-    "wof:geomhash": "6ccc35b24613937e4a4b6578abec802a",
+    "wof:geomhash": "8a6ccab9c57d88397d28af6d849e41a1",
     "wof:hierarchy": [
       {
         "building_id": 1159554803,
@@ -77,7 +77,7 @@
     ],
     "wof:id": 1226604743,
     "wof:label": "Kids' Spot II (1998-10-01 - None)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Kids' Spot II: Exploratorium",
     "wof:parent_id": 1360392591,
     "wof:placetype": "installation",
@@ -93,10 +93,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.39008706282495,
-    37.62086428382005,
-    -122.39008706282495,
-    37.62086428382005
+    -122.390087,
+    37.620864,
+    -122.390087,
+    37.620864
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.390087,37.620864]]}
 }

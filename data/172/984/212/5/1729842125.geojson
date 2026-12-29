@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.384786,37.614336,-122.384786,37.614336",
-    "geom:latitude": 37.614336211275,
-    "geom:longitude": -122.38478634711926,
+    "geom:latitude": 37.614336,
+    "geom:longitude": -122.384786,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "2019-07-22",
@@ -44,7 +44,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614384159,
-    "wof:geomhash": "bce8e524cdd3e46ff82f8b660acc5c3f",
+    "wof:geomhash": "9ab0ab6b5c5e99e3fb6d78d0e06b3c66",
     "wof:hierarchy": [
       {
         "building_id": 1159396321,
@@ -62,7 +62,7 @@
       }
     ],
     "wof:id": 1729842125,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Kids’ Spot: Redwood Forest",
     "wof:parent_id": 1360516247,
     "wof:placetype": "installation",
@@ -76,10 +76,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38478634711926,
-    37.614336211275,
-    -122.38478634711926,
-    37.614336211275
+    -122.384786,
+    37.614336,
+    -122.384786,
+    37.614336
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.384786,37.614336]]}
 }

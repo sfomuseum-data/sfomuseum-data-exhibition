@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 1011.733836,
     "geom:bbox": "-122.389020,37.614533,-122.389020,37.614533",
-    "geom:latitude": 37.61453299582842,
-    "geom:longitude": -122.38901990349568,
+    "geom:latitude": 37.614533,
+    "geom:longitude": -122.38902,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -58,7 +58,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384146,
-    "wof:geomhash": "e167e38e27ef020276422c2d65896e99",
+    "wof:geomhash": "e0dd9bb6a5efe8f4868925375ac22dc0",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -78,7 +78,7 @@
     ],
     "wof:id": 1226620513,
     "wof:label": "Caticons: The Cat in Art (2018-07-20 - 2019-04-22)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Caticons: The Cat in Art",
     "wof:parent_id": 1159157039,
     "wof:placetype": "installation",
@@ -89,10 +89,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38901990349568,
-    37.61453299582842,
-    -122.38901990349568,
-    37.61453299582842
+    -122.38902,
+    37.614533,
+    -122.38902,
+    37.614533
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.38902,37.614533]]}
 }

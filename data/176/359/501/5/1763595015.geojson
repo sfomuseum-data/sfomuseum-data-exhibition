@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.387797,37.614357,-122.387797,37.614357",
-    "geom:latitude": 37.61435718833335,
-    "geom:longitude": -122.38779703838323,
+    "geom:latitude": 37.614357,
+    "geom:longitude": -122.387797,
     "millsfield:count_collection_objects": 1,
     "mz:is_current": 0,
     "sfo:level": -1,
@@ -48,7 +48,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1651003440,
-    "wof:geomhash": "78c279e5948682f9cdd00a0e489ee727",
+    "wof:geomhash": "b4a411fed6d58d5dfe3ee725fdc60e76",
     "wof:hierarchy": [
       {
         "arcade_id": 1729813675,
@@ -81,7 +81,7 @@
       }
     ],
     "wof:id": 1763595015,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Special Collections Poster: Qantas Airways",
     "wof:parent_id": 1729813685,
     "wof:placetype": "installation",
@@ -91,10 +91,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38779703838323,
-    37.61435718833335,
-    -122.38779703838323,
-    37.61435718833335
+    -122.387797,
+    37.614357,
+    -122.387797,
+    37.614357
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.387797,37.614357],[-122.387797,37.614357]]}
 }

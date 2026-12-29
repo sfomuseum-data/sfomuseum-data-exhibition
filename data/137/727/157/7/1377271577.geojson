@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 319.866099,
     "geom:bbox": "-122.387515,37.617685,-122.387515,37.617685",
-    "geom:latitude": 37.61768511229672,
-    "geom:longitude": -122.38751545660425,
+    "geom:latitude": 37.617685,
+    "geom:longitude": -122.387515,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -52,7 +52,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384149,
-    "wof:geomhash": "319ddbbae05503b868e7e9833b4e2935",
+    "wof:geomhash": "338c0bd815667ad05d2acbc3c7d36eb8",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -70,7 +70,7 @@
       }
     ],
     "wof:id": 1377271577,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Philip Cheung: The Central Pacific ",
     "wof:parent_id": 1159157051,
     "wof:placetype": "installation",
@@ -81,10 +81,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38751545660425,
-    37.61768511229672,
-    -122.38751545660425,
-    37.61768511229672
+    -122.387515,
+    37.617685,
+    -122.387515,
+    37.617685
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.387515,37.617685]]}
 }

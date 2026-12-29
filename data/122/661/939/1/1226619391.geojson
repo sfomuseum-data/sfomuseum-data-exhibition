@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 1128.729477,
     "geom:bbox": "-122.389725,37.616594,-122.389725,37.616594",
-    "geom:latitude": 37.61659358252093,
-    "geom:longitude": -122.38972520542025,
+    "geom:latitude": 37.616594,
+    "geom:longitude": -122.389725,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -52,7 +52,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384146,
-    "wof:geomhash": "082a8195cb004a023470146fd63627b2",
+    "wof:geomhash": "3cccdeac0dd20b969e31a51d9b6fa8ea",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -71,7 +71,7 @@
     ],
     "wof:id": 1226619391,
     "wof:label": "The Wit and Whimsy of Victorian Majolica (2008-02-15 - 2008-10-06)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "The Wit and Whimsy of Victorian Majolica",
     "wof:parent_id": 1360516285,
     "wof:placetype": "installation",
@@ -82,10 +82,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38972520542025,
-    37.61659358252093,
-    -122.38972520542025,
-    37.61659358252093
+    -122.389725,
+    37.616594,
+    -122.389725,
+    37.616594
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.389725,37.616594]]}
 }

@@ -11,8 +11,8 @@
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/kids-spot-butterfly-wall",
     "geom:area": 0,
     "geom:bbox": "-122.381495,37.617655,-122.381495,37.617655",
-    "geom:latitude": 37.61765503011678,
-    "geom:longitude": -122.3814947421135,
+    "geom:latitude": 37.617655,
+    "geom:longitude": -122.381495,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "",
@@ -47,7 +47,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614384171,
-    "wof:geomhash": "6284176919d789e59f80009a150dcb86",
+    "wof:geomhash": "8b51196ca5acdb4db7274da8f8c79311",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1729842157,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Kids’ Spot: Butterfly Wall",
     "wof:parent_id": 1360516245,
     "wof:placetype": "installation",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3814947421135,
-    37.61765503011678,
-    -122.3814947421135,
-    37.61765503011678
+    -122.381495,
+    37.617655,
+    -122.381495,
+    37.617655
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.381495,37.617655]]}
 }

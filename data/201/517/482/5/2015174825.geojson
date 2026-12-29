@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.384814,37.617787,-122.384814,37.617787",
-    "geom:latitude": 37.61778741781103,
-    "geom:longitude": -122.38481416647545,
+    "geom:latitude": 37.617787,
+    "geom:longitude": -122.384814,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "2007-12-02",
@@ -44,7 +44,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1775077980,
-    "wof:geomhash": "1fde841405360310145dc691bbe7eb40",
+    "wof:geomhash": "3699d5ddb010c267404a0748c73e3f89",
     "wof:hierarchy": [
       {
         "building_id": 1159396337,
@@ -62,7 +62,7 @@
       }
     ],
     "wof:id": 2015174825,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Leo Holub: Artists in their Studios",
     "wof:parent_id": 1360521555,
     "wof:placetype": "installation",
@@ -72,10 +72,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38481416647545,
-    37.61778741781103,
-    -122.38481416647545,
-    37.61778741781103
+    -122.384814,
+    37.617787,
+    -122.384814,
+    37.617787
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.384814,37.617787]]}
 }

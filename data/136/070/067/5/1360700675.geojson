@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 88.966289,
     "geom:bbox": "-122.385605,37.612580,-122.385605,37.612580",
-    "geom:latitude": 37.612579503649634,
-    "geom:longitude": -122.38560464919266,
+    "geom:latitude": 37.61258,
+    "geom:longitude": -122.385605,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -57,7 +57,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384147,
-    "wof:geomhash": "77219436af413c237cd6faa585a6c3c8",
+    "wof:geomhash": "4fd88751b74bdd571e6758b0553f70e0",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -76,7 +76,7 @@
       }
     ],
     "wof:id": 1360700675,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Millee Tibbs: Air/Plains                            ",
     "wof:parent_id": 1159157077,
     "wof:placetype": "installation",
@@ -87,10 +87,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38560464919266,
-    37.612579503649634,
-    -122.38560464919266,
-    37.612579503649634
+    -122.385605,
+    37.61258,
+    -122.385605,
+    37.61258
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.385605,37.61258]]}
 }

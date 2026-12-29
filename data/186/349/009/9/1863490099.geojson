@@ -11,8 +11,8 @@
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/kids-spot-spirogyrate",
     "geom:area": 0,
     "geom:bbox": "-122.384454,37.618670,-122.384454,37.618670",
-    "geom:latitude": 37.61866960803538,
-    "geom:longitude": -122.38445430994034,
+    "geom:latitude": 37.61867,
+    "geom:longitude": -122.384454,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "",
@@ -47,7 +47,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614384170,
-    "wof:geomhash": "ffe87401a72d68815b8d1ed5499b092e",
+    "wof:geomhash": "8452b4afcffa216724f3efc2145486e5",
     "wof:hierarchy": [
       {
         "building_id": 1159157271,
@@ -67,7 +67,7 @@
     ],
     "wof:id": 1863490099,
     "wof:label": "Kids’ Spot: Spirogyrate (2017~)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Kids’ Spot: Spirogyrate",
     "wof:parent_id": 1175727175,
     "wof:placetype": "installation",
@@ -83,10 +83,10 @@
     ]
   },
   "bbox": [
-    -122.38445430994034,
-    37.61866960803538,
-    -122.38445430994034,
-    37.61866960803538
+    -122.384454,
+    37.61867,
+    -122.384454,
+    37.61867
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.384454,37.61867]]}
 }

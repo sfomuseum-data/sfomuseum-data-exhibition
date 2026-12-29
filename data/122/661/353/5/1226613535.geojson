@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 397.817241,
     "geom:bbox": "-122.387308,37.620404,-122.387308,37.620404",
-    "geom:latitude": 37.62040377299203,
-    "geom:longitude": -122.38730757726586,
+    "geom:latitude": 37.620404,
+    "geom:longitude": -122.387308,
     "iso:country": "US",
     "mz:hierarchy_label": 1,
     "mz:is_current": 0,
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384148,
-    "wof:geomhash": "b074f108c349c510539bdc52894c4914",
+    "wof:geomhash": "0c4824885bf40c6d0d87fa79a597929a",
     "wof:hierarchy": [
       {
         "building_id": 1159554803,
@@ -74,7 +74,7 @@
     ],
     "wof:id": 1226613535,
     "wof:label": "Art Deco Architecture (1989-05-17 - 1989-07-12)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Art Deco Architecture",
     "wof:parent_id": 1360516145,
     "wof:placetype": "installation",
@@ -85,10 +85,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38730757726586,
-    37.62040377299203,
-    -122.38730757726586,
-    37.62040377299203
+    -122.387308,
+    37.620404,
+    -122.387308,
+    37.620404
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.387308,37.620404]]}
 }

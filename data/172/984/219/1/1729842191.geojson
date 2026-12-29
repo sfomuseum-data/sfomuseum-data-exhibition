@@ -11,8 +11,8 @@
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/kids-spot-san-francisco-bay-area-bird-encounters",
     "geom:area": 0,
     "geom:bbox": "-122.381226,37.617538,-122.381226,37.617538",
-    "geom:latitude": 37.61753800404816,
-    "geom:longitude": -122.3812258897383,
+    "geom:latitude": 37.617538,
+    "geom:longitude": -122.381226,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "",
@@ -47,7 +47,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614384183,
-    "wof:geomhash": "38a9fdcbdfe9f48f2b9b51ca9c1c22b1",
+    "wof:geomhash": "61cb9364438b61b78c3cb2ea6bf6f39c",
     "wof:hierarchy": [
       {
         "building_id": 1159396333,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1729842191,
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Kids’ Spot: Bay Area Bird Encounters",
     "wof:parent_id": 1360516253,
     "wof:placetype": "installation",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3812258897383,
-    37.61753800404816,
-    -122.3812258897383,
-    37.61753800404816
+    -122.381226,
+    37.617538,
+    -122.381226,
+    37.617538
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.381226,37.617538]]}
 }

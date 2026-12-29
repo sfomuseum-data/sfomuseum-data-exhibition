@@ -10,8 +10,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.388191,37.614417,-122.388191,37.614417",
-    "geom:latitude": 37.61441704389456,
-    "geom:longitude": -122.38819101441787,
+    "geom:latitude": 37.614417,
+    "geom:longitude": -122.388191,
     "iso:country": "US",
     "millsfield:count_collection_objects": 12,
     "mz:hierarchy_label": 1,
@@ -54,7 +54,7 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614384146,
-    "wof:geomhash": "f10cd94d261efad95e72d43d40cceff7",
+    "wof:geomhash": "70d1c6d383e1b203280d04ef8af209b3",
     "wof:hierarchy": [
       {
         "arcade_id": 1729813675,
@@ -88,7 +88,7 @@
     ],
     "wof:id": 1729859165,
     "wof:label": "Above the Bay: The Aerial Photography of Stanley Page (2020-~05)",
-    "wof:lastmodified": 1798580985,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Above the Bay: The Aerial Photography of Stanley Page",
     "wof:parent_id": 1729813735,
     "wof:placetype": "installation",
@@ -101,10 +101,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38819101441787,
-    37.61441704389456,
-    -122.38819101441787,
-    37.61441704389456
+    -122.388191,
+    37.614417,
+    -122.388191,
+    37.614417
   ],
   "geometry": {"type":"MultiPoint","coordinates":[[-122.388191,37.614417],[-122.388191,37.614417]]}
 }
