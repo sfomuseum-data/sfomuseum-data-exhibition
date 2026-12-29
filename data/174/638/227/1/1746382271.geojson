@@ -2,11 +2,9 @@
   "id": 1746382271,
   "type": "Feature",
   "properties": {
-    "date:cessation_lower": "2019-12-31",
-    "date:cessation_upper": "2019-12-31",
     "date:inception_lower": "2019-12-01",
     "date:inception_upper": "2019-12-01",
-    "edtf:cessation": "2019-12-31",
+    "edtf:cessation": "..",
     "edtf:inception": "2019-12-01",
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/1954-san-francisco-international-airport-terminal",
     "geom:area": 0,
@@ -65,7 +63,7 @@
       }
     ],
     "wof:id": 1746382271,
-    "wof:lastmodified": 1798585448,
+    "wof:lastmodified": 1798587807,
     "wof:name": "Special Exhibit: T2 Sky Terrace",
     "wof:parent_id": 1729828959,
     "wof:placetype": "installation",
