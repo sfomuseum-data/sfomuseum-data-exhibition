@@ -46,7 +46,8 @@
       1360516451,
       85922583,
       85688637,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226618155,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226618155,
     "wof:label": "A Celebration of Life: Photographs from On Lok Senior Services (1993-07-01 - 1993-09-01)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "A Celebration of Life: Photographs from On Lok Senior Services",
     "wof:parent_id": 1360516451,
     "wof:placetype": "installation",

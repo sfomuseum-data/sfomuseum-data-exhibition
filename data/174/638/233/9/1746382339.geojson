@@ -11,8 +11,8 @@
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/art-school-san-francisco-bays-manga-drawing-club",
     "geom:area": 0,
     "geom:bbox": "-122.384379,37.614894,-122.384379,37.614894",
-    "geom:latitude": 37.61489427207149,
-    "geom:longitude": -122.38437920019275,
+    "geom:latitude": 37.614894,
+    "geom:longitude": -122.384379,
     "mz:is_current": 0,
     "sfo:level": 1,
     "sfomuseum:date_end": "2020-06-21",
@@ -48,7 +48,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1614384188,
-    "wof:geomhash": "d990ba48d4ca43c1f4ebd16379b1fae9",
+    "wof:geomhash": "199c4a6535a9b150110c10261e622b03",
     "wof:hierarchy": [
       {
         "building_id": 1729792387,
@@ -79,7 +79,7 @@
     ],
     "wof:id": 1746382339,
     "wof:label": "Art School of San Francisco Bay’s Manga Drawing Club (2020-~05)",
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Art School of San Francisco Bay’s Manga Drawing Club",
     "wof:parent_id": 1729837319,
     "wof:placetype": "installation",
@@ -90,13 +90,15 @@
     "wof:superseded_by": [
       1746382341
     ],
-    "wof:supersedes": []
+    "wof:supersedes": [
+      1729859167
+    ]
   },
   "bbox": [
-    -122.38437920019275,
-    37.61489427207149,
-    -122.38437920019275,
-    37.61489427207149
+    -122.384379,
+    37.614894,
+    -122.384379,
+    37.614894
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38437920019275,37.61489427207149]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384379,37.614894]]}
 }

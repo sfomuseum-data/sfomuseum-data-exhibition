@@ -11,8 +11,8 @@
     "flysfo:url": "https://www.sfomuseum.org/exhibitions/stoneware-stories",
     "geom:area": 0,
     "geom:bbox": "-122.388999,37.614603,-122.388999,37.614603",
-    "geom:latitude": 37.61460330113117,
-    "geom:longitude": -122.38899932815504,
+    "geom:latitude": 37.614603,
+    "geom:longitude": -122.388999,
     "mz:is_current": 0,
     "sfo:level": -1,
     "sfomuseum:date_end": "2022-02-13",
@@ -44,16 +44,19 @@
       554784711,
       85688637,
       1745882335,
-      102085387
+      102085387,
+      1763588121,
+      1763588469,
+      1763588369
     ],
     "wof:country": "US",
     "wof:created": 1632339550,
-    "wof:geomhash": "05df9efcb57f9c1c16fc5580d4d8dcf5",
+    "wof:geomhash": "a3354bdc97dad992aafc141ad631a411",
     "wof:hierarchy": [
       {
-        "building_id": 1745882083,
+        "building_id": 1763588121,
         "campus_id": 102527513,
-        "concourse_id": 1745882437,
+        "concourse_id": 1763588469,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
@@ -62,7 +65,7 @@
         "locality_id": 85922583,
         "postalcode_id": 554784711,
         "region_id": 85688637,
-        "wing_id": 1745882335
+        "wing_id": 1763588369
       },
       {
         "building_id": 1745882083,
@@ -78,7 +81,7 @@
       }
     ],
     "wof:id": 1746382273,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Stoneware Stories: Folk Pottery of Edgefield, South Carolina",
     "wof:parent_id": 1745887097,
     "wof:placetype": "installation",
@@ -88,10 +91,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38899932815504,
-    37.61460330113117,
-    -122.38899932815504,
-    37.61460330113117
+    -122.388999,
+    37.614603,
+    -122.388999,
+    37.614603
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38899932815504,37.61460330113117],[-122.38899932815504,37.61460330113117]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.388999,37.614603],[-122.388999,37.614603]]}
 }

@@ -12,8 +12,8 @@
     "geom:area": 0,
     "geom:area_square_m": 0,
     "geom:bbox": "-122.387716,37.614387,-122.387716,37.614387",
-    "geom:latitude": 37.61438704894156,
-    "geom:longitude": -122.38771606556722,
+    "geom:latitude": 37.614387,
+    "geom:longitude": -122.387716,
     "iso:country": "US",
     "millsfield:count_collection_objects": 24,
     "mz:hierarchy_label": 1,
@@ -55,9 +55,10 @@
     "wof:breaches": [],
     "wof:country": "US",
     "wof:created": 1614897535,
-    "wof:geomhash": "3f06625087c54d8890d1242e8f3e173f",
+    "wof:geomhash": "6b8b886a7143ddb3049f8d9c9051db57",
     "wof:hierarchy": [
       {
+        "arcade_id": 1477855937,
         "building_id": 1477855605,
         "campus_id": 102527513,
         "concourse_id": 1477855927,
@@ -87,7 +88,7 @@
       }
     ],
     "wof:id": 1495157219,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Widebody: The Launch of the Jumbojets in the Early 1970s",
     "wof:parent_id": 1477855949,
     "wof:placetype": "installation",
@@ -98,10 +99,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.38771606556722,
-    37.61438704894156,
-    -122.38771606556722,
-    37.61438704894156
+    -122.387716,
+    37.614387,
+    -122.387716,
+    37.614387
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38771606556722,37.61438704894156],[-122.38771606556722,37.61438704894156]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.387716,37.614387],[-122.387716,37.614387]]}
 }

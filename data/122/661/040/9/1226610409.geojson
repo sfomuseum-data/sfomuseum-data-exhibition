@@ -46,7 +46,8 @@
       1159157881,
       85922583,
       85688637,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226610409,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226610409,
     "wof:label": "Children's Art: Art for Recovery UCSF/Mount Zion Hospital (1994-09-16 - 1994-10-15)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "UCSF Mount Zion Hospital: Art for Recovery",
     "wof:parent_id": 1159157881,
     "wof:placetype": "installation",

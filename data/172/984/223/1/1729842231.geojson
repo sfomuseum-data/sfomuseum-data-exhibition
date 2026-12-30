@@ -40,13 +40,15 @@
       85922583,
       85688637,
       1360521571,
-      1159396107
+      1159396107,
+      554784711
     ],
     "wof:country": "US",
     "wof:created": 1614384196,
     "wof:geomhash": "e29cf68e891156b51b715c504db9a5f4",
     "wof:hierarchy": [
       {
+        "arcade_id": 1360521571,
         "building_id": 1159396319,
         "campus_id": 102527513,
         "continent_id": 102191575,
@@ -56,13 +58,14 @@
         "installation_id": 1729842231,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "venue_id": 1360521571,
         "wing_id": 1159396107
       }
     ],
     "wof:id": 1729842231,
-    "wof:lastmodified": 1798532489,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Legends of the Air",
     "wof:parent_id": 1360541569,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       1360516477,
       85922583,
       85688637,
-      1159396115
+      1159396115,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226605375,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396115
       }
     ],
     "wof:id": 1226605375,
     "wof:label": "Origami: The Art of Paper Folding (2001-09-05 - 2002-03-04)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Origami: The Art of Paper Folding",
     "wof:parent_id": 1360516477,
     "wof:placetype": "installation",

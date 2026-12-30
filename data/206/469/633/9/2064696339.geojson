@@ -1,0 +1,97 @@
+{
+  "id": 2064696339,
+  "type": "Feature",
+  "properties": {
+    "date:cessation_lower": "2021-05-25",
+    "date:cessation_upper": "2021-05-25",
+    "date:inception_lower": "2020-05-01",
+    "date:inception_upper": "2020-05-31",
+    "edtf:cessation": "2021-05-25",
+    "edtf:inception": "2020-~05",
+    "flysfo:url": "https://www.sfomuseum.org/exhibitions/1954-san-francisco-international-airport-terminal",
+    "geom:area": 0,
+    "geom:bbox": "-122.383457,37.617396,-122.383457,37.617396",
+    "geom:latitude": 37.617396,
+    "geom:longitude": -122.383457,
+    "mz:is_current": 0,
+    "sfo:level": -1,
+    "sfomuseum:date_end": "",
+    "sfomuseum:date_start": "2019-12-20",
+    "sfomuseum:description": "This reproduction exhibition will consist of large-scale black and white images depicting the history of SFO terminal and is to be located in T2 Sky Terrace areas: STAIR WELL, ELEVATOR AREA, CAFE",
+    "sfomuseum:exhibition_id": 1831,
+    "sfomuseum:has_brochure": 0,
+    "sfomuseum:has_catalog": 0,
+    "sfomuseum:hashtag": "",
+    "sfomuseum:on_display": 0,
+    "sfomuseum:placetype": "exhibition",
+    "sfomuseum:post_security": -1,
+    "sfomuseum:type": "Aviation",
+    "src:geom": "sfomuseum",
+    "wof:belongsto": [
+      102527513,
+      102191575,
+      85633793,
+      102087579,
+      85922583,
+      554784711,
+      85688637,
+      102085387,
+      2064696333,
+      1729792387,
+      1729792433,
+      1729792389
+    ],
+    "wof:country": "US",
+    "wof:created": 1632339550,
+    "wof:geomhash": "7d82675432f97a211d98c6c52b122d2e",
+    "wof:hierarchy": [
+      {
+        "arcade_id": 2064696333,
+        "building_id": 1729792387,
+        "campus_id": 102527513,
+        "concourse_id": 1729792433,
+        "continent_id": 102191575,
+        "country_id": 85633793,
+        "county_id": 102087579,
+        "installation_id": 2064696339,
+        "locality_id": 85922583,
+        "postalcode_id": 554784711,
+        "region_id": 85688637,
+        "wing_id": 1729792389
+      },
+      {
+        "arcade_id": 2064696333,
+        "building_id": 1729792387,
+        "campus_id": 102527513,
+        "concourse_id": 1729792433,
+        "continent_id": 102191575,
+        "country_id": 85633793,
+        "county_id": 102085387,
+        "installation_id": 2064696339,
+        "region_id": 85688637,
+        "wing_id": 1729792389
+      }
+    ],
+    "wof:id": 2064696339,
+    "wof:lastmodified": 1798589461,
+    "wof:label": "Special Exhibit: T2 Sky Terrace (2020-~05)",    
+    "wof:name": "Special Exhibit: T2 Sky Terrace",
+    "wof:parent_id": 2064696333,
+    "wof:placetype": "installation",
+    "wof:placetype_alt": "exhibition",
+    "wof:repo": "sfomuseum-data-exhibition",
+    "wof:superseded_by": [
+      2064696341
+    ],
+    "wof:supersedes": [
+      1746382271
+    ]
+  },
+  "bbox": [
+    -122.383457,
+    37.617396,
+    -122.383457,
+    37.617396
+  ],
+  "geometry": {"type":"Point","coordinates":[-122.383457,37.617396]}
+}

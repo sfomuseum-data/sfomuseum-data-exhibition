@@ -46,7 +46,8 @@
       85688637,
       1159554801,
       1159157927,
-      1159554819
+      1159554819,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226613647,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554819
       }
     ],
     "wof:id": 1226613647,
     "wof:label": "Victorian Architecture of San Francisco (1988-01-16 - 1988-12-31)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Victorian Architecture of San Francisco",
     "wof:parent_id": 1159157927,
     "wof:placetype": "installation",

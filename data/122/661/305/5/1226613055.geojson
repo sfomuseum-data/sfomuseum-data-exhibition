@@ -46,7 +46,8 @@
       85688637,
       1159554801,
       1159157915,
-      1159554827
+      1159554827,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226613055,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554827
       }
     ],
     "wof:id": 1226613055,
     "wof:label": "Day of the Dead (1988-10-01 - 1988-11-15)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Day of the Dead",
     "wof:parent_id": 1159157915,
     "wof:placetype": "installation",

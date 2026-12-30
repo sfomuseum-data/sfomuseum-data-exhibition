@@ -46,7 +46,8 @@
       1159157923,
       85922583,
       85688637,
-      1159554815
+      1159554815,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226612591,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554815
       }
     ],
     "wof:id": 1226612591,
     "wof:label": "California Scenes (1987-07-06 - 1987-08-01)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "California Scenes",
     "wof:parent_id": 1159157923,
     "wof:placetype": "installation",

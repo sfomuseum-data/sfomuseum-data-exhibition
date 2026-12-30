@@ -46,7 +46,8 @@
       1159157873,
       85922583,
       85688637,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226607089,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226607089,
     "wof:label": "Tomb Treasures from China: The Buried Art of Ancient Xi'an (1994-07-18 - 1995-01-25)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Tomb Treasures from China: The Buried Art of Ancient Xi'an",
     "wof:parent_id": 1159157873,
     "wof:placetype": "installation",

@@ -46,7 +46,8 @@
       1360516451,
       85922583,
       85688637,
-      1159554821
+      1159554821,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226609381,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554821
       }
     ],
     "wof:id": 1226609381,
     "wof:label": "Recycling the Bay Area: The Clean City Coalition Artist in Residence Program (1995-04-16 - 1995-06-15)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Recycling the Bay Area: The Clean City Coalition Artist in Residence Program",
     "wof:parent_id": 1360516451,
     "wof:placetype": "installation",

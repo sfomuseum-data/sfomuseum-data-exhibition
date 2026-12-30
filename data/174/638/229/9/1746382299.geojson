@@ -11,8 +11,8 @@
     "flysfo:url": "",
     "geom:area": 0,
     "geom:bbox": "-122.385020,37.613345,-122.385020,37.613345",
-    "geom:latitude": 37.6133449408613,
-    "geom:longitude": -122.38502042073,
+    "geom:latitude": 37.613345,
+    "geom:longitude": -122.38502,
     "mz:is_current": 0,
     "sfo:level": 2,
     "sfomuseum:date_end": "2024-04-22",
@@ -46,7 +46,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1632339559,
-    "wof:geomhash": "bd385a15183353bc1ed42595ae597b42",
+    "wof:geomhash": "b680745c16b05a1d324115d275a64465",
     "wof:hierarchy": [
       {
         "building_id": 1745882083,
@@ -76,22 +76,23 @@
       }
     ],
     "wof:id": 1746382299,
-    "wof:lastmodified": 1798532486,
+    "wof:lastmodified": 1798585448,
     "wof:name": "Harvey Milk Temporary Concession Walls",
     "wof:parent_id": 1745887101,
     "wof:placetype": "installation",
     "wof:placetype_alt": "exhibition",
     "wof:repo": "sfomuseum-data-exhibition",
     "wof:superseded_by": [
+      1863466805,
       1863468913
     ],
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38502042073,
-    37.6133449408613,
-    -122.38502042073,
-    37.6133449408613
+    -122.38502,
+    37.613345,
+    -122.38502,
+    37.613345
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38502042073,37.6133449408613],[-122.38502042073,37.6133449408613]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.38502,37.613345],[-122.38502,37.613345]]}
 }

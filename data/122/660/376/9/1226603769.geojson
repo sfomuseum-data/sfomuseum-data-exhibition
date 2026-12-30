@@ -46,7 +46,8 @@
       102087579,
       85688637,
       1159554803,
-      1159554817
+      1159554817,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1226603769,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159554817
       }
     ],
     "wof:id": 1226603769,
     "wof:label": "Barbie® Takes A Vacation to Exotic Places (1996-11-07 - 1997-04-24)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Barbie® Takes A Vacation to Exotic Places",
     "wof:parent_id": 1159157883,
     "wof:placetype": "installation",

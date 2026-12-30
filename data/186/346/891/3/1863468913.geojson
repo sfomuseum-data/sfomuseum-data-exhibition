@@ -76,7 +76,7 @@
     ],
     "wof:id": 1863468913,
     "wof:label": "Harvey Milk Temporary Concession Walls (2021-11-09)",
-    "wof:lastmodified": 1774683464,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Harvey Milk Temporary Concession Walls",
     "wof:parent_id": 1763588509,
     "wof:placetype": "installation",
@@ -85,7 +85,9 @@
     "wof:superseded_by": [
       1863466805
     ],
-    "wof:supersedes": []
+    "wof:supersedes": [
+      1746382299
+    ]
   },
   "bbox": [
     -122.38471468752768,
@@ -93,5 +95,5 @@
     -122.38471468752768,
     37.61331589805658
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.38471468752768,37.61331589805658],[-122.38471468752768,37.61331589805658]]}
+  "geometry": {"type":"MultiPoint","coordinates":[[-122.384715,37.613316],[-122.384715,37.613316]]}
 }

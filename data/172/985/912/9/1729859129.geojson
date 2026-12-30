@@ -46,7 +46,8 @@
       85688637,
       1159396333,
       1360516457,
-      1159396109
+      1159396109,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1729859129,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396109
       }
     ],
     "wof:id": 1729859129,
     "wof:label": "Kids’ Spot (2011~)",
-    "wof:lastmodified": 1798532484,
+    "wof:lastmodified": 1798580985,
     "wof:name": "Kids’ Spot",
     "wof:parent_id": 1360516457,
     "wof:placetype": "installation",

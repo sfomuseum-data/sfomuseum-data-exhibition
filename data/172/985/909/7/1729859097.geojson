@@ -46,7 +46,8 @@
       85688637,
       1159396319,
       1360516485,
-      1159396123
+      1159396123,
+      554784711
     ],
     "wof:breaches": [],
     "wof:country": "US",
@@ -63,13 +64,14 @@
         "installation_id": 1729859097,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
+        "postalcode_id": 554784711,
         "region_id": 85688637,
         "wing_id": 1159396123
       }
     ],
     "wof:id": 1729859097,
     "wof:label": "French American International School (2000~)",
-    "wof:lastmodified": 1798532485,
+    "wof:lastmodified": 1798580985,
     "wof:name": "French American International School",
     "wof:parent_id": 1360516485,
     "wof:placetype": "installation",
